@@ -1,10 +1,10 @@
-# [⬇ ダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-win-x64-single.zip)
+# [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-win-x64-single.zip)
 
 **MultiSite Monitor 最新版 v0.1.26**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
 
 **保存期限なし**　｜　**ログイン不要**
 
-上の「ダウンロードはこちら」を押すと、単体版の ZIP がダウンロードされます。公開中は何度でもダウンロードできます。新版が公開されると、同じリンクから新版を取得できます。
+上の「最新版のダウンロードはこちら」を押すと、単体版の ZIP がダウンロードされます。公開中は何度でもダウンロードできます。新版が公開されると、同じリンクから新版を取得できます。
 
 ## 初めて使う方へ
 
@@ -30,6 +30,6 @@
 <details>
 <summary>管理者向け　ZIP の SHA-256</summary>
 
-`25fda285f6b33761b665790b599c5cd57891267a3265ba906cccde04abc83358`
+`668e31158de45e2cc2e89f464e82e6284b12a19dab663bfc26f7155181693f65`
 
 </details>
