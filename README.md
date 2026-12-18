@@ -1,15 +1,15 @@
-# [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-win-x64-single.zip)
+# [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-v0.1.27-win-x64-single.zip)
 
 **MultiSite Monitor 最新版 v0.1.27**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
 
 **保存期限なし**　｜　**ログイン不要**
 
-上の「最新版のダウンロードはこちら」を押すと、単体版の ZIP がダウンロードされます。公開中は何度でもダウンロードできます。新版が公開されると、同じリンクから新版を取得できます。
+上の「最新版のダウンロードはこちら」を押すと、単体版の ZIP がダウンロードされます。公開中は何度でもダウンロードできます。新版もこのページの先頭からダウンロードできます。
 
 ## 初めて使う方へ
 
 1. エクスプローラーで「ダウンロード」を開きます。
-2. **MultiSiteMonitor-win-x64-single.zip** を右クリックし、**「すべて展開」→「展開」** を選びます。
+2. **MultiSiteMonitor-v0.1.27-win-x64-single.zip** を右クリックし、**「すべて展開」→「展開」** を選びます。
 3. 展開したフォルダーの **MultiSiteMonitor.exe** をダブルクリックします。
 4. 「最初のサイトを追加」を押し、表示したいサイトを登録します。各サイトにはご自身のアカウントでログインしてください。
 
