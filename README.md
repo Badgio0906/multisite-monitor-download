@@ -1,6 +1,6 @@
 # [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-win-x64-single.zip)
 
-**MultiSite Monitor 最新版 v0.1.26**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
+**MultiSite Monitor 最新版 v0.1.27**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
 
 **保存期限なし**　｜　**ログイン不要**
 
@@ -17,7 +17,7 @@
 
 ## すでにお使いの方へ
 
-画面左上のバージョンが **v0.1.26** なら更新は不要です。
+画面左上のバージョンが **v0.1.27** なら更新は不要です。
 
 更新するときは下書きを保存し、アプリを終了します。上のリンクからダウンロードし、新しいフォルダーに展開して起動してください。同じパソコンの同じ Windows ユーザーなら、登録サイトや設定を引き続き使えます。ショートカットを使う場合は新しいファイルを指定してください。
 
@@ -30,6 +30,6 @@
 <details>
 <summary>管理者向け　ZIP の SHA-256</summary>
 
-`668e31158de45e2cc2e89f464e82e6284b12a19dab663bfc26f7155181693f65`
+`70cc93282d38078b7c9e6018f33adaeb616c8f073cf81fa1ae1612a755c73329`
 
 </details>
