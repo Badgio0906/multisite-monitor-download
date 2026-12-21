@@ -1,6 +1,6 @@
-# [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-v0.1.27-win-x64-single.zip)
+# [最新版のダウンロードはこちら](https://github.com/Badgio0906/multisite-monitor-download/raw/refs/heads/main/MultiSiteMonitor-v0.1.28-win-x64-single.zip)
 
-**MultiSite Monitor 最新版 v0.1.27**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
+**MultiSite Monitor 最新版 v0.1.28**　｜　Windows 11（64ビット）用　｜　ZIP・約60 MB
 
 **保存期限なし**　｜　**ログイン不要**
 
@@ -9,15 +9,25 @@
 ## 初めて使う方へ
 
 1. エクスプローラーで「ダウンロード」を開きます。
-2. **MultiSiteMonitor-v0.1.27-win-x64-single.zip** を右クリックし、**「すべて展開」→「展開」** を選びます。
+2. **MultiSiteMonitor-v0.1.28-win-x64-single.zip** を右クリックし、**「すべて展開」→「展開」** を選びます。
 3. 展開したフォルダーの **MultiSiteMonitor.exe** をダブルクリックします。
 4. 「最初のサイトを追加」を押し、表示したいサイトを登録します。各サイトにはご自身のアカウントでログインしてください。
 
 起動後の操作やショートカットは、同じフォルダーにある **README.txt** で確認できます。
 
+## ショートカットキーの初期設定
+
+| 操作 | キー（サイト番号は1～8） |
+| --- | --- |
+| フォーカス | Alt＋番号 |
+| 全画面 | Ctrl＋番号 |
+| 非表示・再表示 | Ctrl＋Alt＋番号 |
+
 ## すでにお使いの方へ
 
-画面左上のバージョンが **v0.1.27** なら更新は不要です。
+**これまで全画面に使っていた Ctrl＋Alt＋番号は、非表示・再表示に変わります。** 初期設定のままの方は自動で切り替わります。キーを変更・解除していた方は現在の割り当てが残ります。すべてのキーを新しい初期設定にそろえるには「設定」→「ショートカットキー」→「初期設定に戻す」→「保存」を選びます。
+
+画面左上のバージョンが **v0.1.28** なら更新は不要です。
 
 更新するときは下書きを保存し、アプリを終了します。上のリンクからダウンロードし、新しいフォルダーに展開して起動してください。同じパソコンの同じ Windows ユーザーなら、登録サイトや設定を引き続き使えます。ショートカットを使う場合は新しいファイルを指定してください。
 
@@ -30,6 +40,6 @@
 <details>
 <summary>管理者向け　ZIP の SHA-256</summary>
 
-`70cc93282d38078b7c9e6018f33adaeb616c8f073cf81fa1ae1612a755c73329`
+`5ceeecfa97298efdb372cda970f54dd0b5db993725b6f9037c82e4e22074cdce`
 
 </details>
